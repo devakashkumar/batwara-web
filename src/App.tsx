@@ -178,7 +178,7 @@ function Hero() {
         No rounding errors. No drama. No server costs.
       </p>
       <div className="hero-actions">
-        <a className="btn-primary" href="https://your-download-link-here.apk">
+        <a className="btn-primary" href="https://appsenjoy.com/f/Mh2aMkYGYN/batwara-1-0-0">
           DOWNLOAD APP
         </a>
         <a className="btn-secondary" href="#features">
