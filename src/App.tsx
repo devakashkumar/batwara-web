@@ -178,7 +178,7 @@ function Hero() {
         No rounding errors. No drama. No server costs.
       </p>
       <div className="hero-actions">
-        <a className="btn-primary" href="#download">
+        <a className="btn-primary" href="https://your-download-link-here.apk">
           DOWNLOAD APP
         </a>
         <a className="btn-secondary" href="#features">
@@ -356,10 +356,10 @@ function CtaSection() {
           Built for Indian bachelor roommates who want zero drama.
         </p>
         <div className="hero-actions" style={{ opacity: 1 }}>
-          <a className="btn-primary" href="#">
+          <a className="btn-primary" href="https://your-download-link-here.apk">
             DOWNLOAD APK
           </a>
-          <a className="btn-secondary" href="#">
+          <a className="btn-secondary" href="github.com/devakashkumar/batwara-web">
             VIEW ON GITHUB
           </a>
         </div>
