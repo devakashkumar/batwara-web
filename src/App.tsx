@@ -5,6 +5,7 @@ import { useEffect, useState, useRef, useCallback } from 'react'
 // ═══════════════════════════════════════════
 const DOWNLOAD_URL = "https://appsenjoy.com/f/Mh2aMkYGYN/batwara-1-0-0";
 const GITHUB_URL = "https://github.com/devakashkumar/batwara-web";
+
 const FEATURES = [
   {
     icon: '₹',
@@ -156,7 +157,7 @@ function Nav() {
         <li><a className="nav-link" onClick={() => scrollTo('features')}>FEATURES</a></li>
         <li><a className="nav-link" onClick={() => scrollTo('how-it-works')}>HOW IT WORKS</a></li>
         <li><a className="nav-link" onClick={() => scrollTo('tech')}>TECH</a></li>
-        <li><a className="nav-cta" onClick={() => scrollTo('download')}>GET THE APP</a></li>
+        <li><a className="nav-cta" href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer">GET THE APP</a></li>
       </ul>
       <button className="nav-mobile-toggle" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Toggle menu">
         <span /><span /><span />
@@ -178,7 +179,7 @@ function Hero() {
         No rounding errors. No drama. No server costs.
       </p>
       <div className="hero-actions">
-        <a className="btn-primary" href="https://appsenjoy.com/f/Mh2aMkYGYN/batwara-1-0-0">
+        <a className="btn-primary" href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer">
           DOWNLOAD APP
         </a>
         <a className="btn-secondary" href="#features">
@@ -356,10 +357,10 @@ function CtaSection() {
           Built for Indian bachelor roommates who want zero drama.
         </p>
         <div className="hero-actions" style={{ opacity: 1 }}>
-          <a className="btn-primary" href="https://your-download-link-here.apk">
+          <a className="btn-primary" href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer">
             DOWNLOAD APK
           </a>
-          <a className="btn-secondary" href="github.com/devakashkumar/batwara-web">
+          <a className="btn-secondary" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
             VIEW ON GITHUB
           </a>
         </div>
@@ -383,12 +384,12 @@ function Footer() {
           <div className="footer-col-title">PRODUCT</div>
           <a href="#features">Features</a>
           <a href="#how-it-works">How It Works</a>
-          <a href="#download">Download</a>
+          <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer">Download</a>
         </div>
         <div className="footer-col">
           <div className="footer-col-title">RESOURCES</div>
+          <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub</a>
           <a href="#">Documentation</a>
-          <a href="#">GitHub</a>
           <a href="#">Privacy Policy</a>
         </div>
       </div>
