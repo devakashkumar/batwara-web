@@ -3,7 +3,8 @@ import { useEffect, useState, useRef, useCallback } from 'react'
 // ═══════════════════════════════════════════
 // BATWARA — Landing Page
 // ═══════════════════════════════════════════
-
+const DOWNLOAD_URL = "https://your-download-link-here.apk";
+const GITHUB_URL = "https://github.com/devakashkumar/batwara-web";
 const FEATURES = [
   {
     icon: '₹',
