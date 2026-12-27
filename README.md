@@ -8,10 +8,10 @@
 
 The roommate expense splitter that gets math right, down to the last paisa.
 
-[![Live Site](https://img.shields.io/badge/LIVE_SITE-Visit-FF4F1F?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR-APP.vercel.app)
+[![Live Site](https://img.shields.io/badge/LIVE_SITE-Visit-FF4F1F?style=for-the-badge&logo=vercel&logoColor=white)](https://batwara-web-eight.vercel.app/)
 [![Download APK](https://img.shields.io/badge/ANDROID-Download_APK-3DD27A?style=for-the-badge&logo=android&logoColor=white)](https://appsenjoy.com/f/vZPqvL5tNj/batwara-1-0-0)
 
-
+### 🌐 [YOUR-APP.vercel.app](https://YOUR-APP.vercel.app)
 
 <img src="public/assets/screenshot-home.jpg" alt="Home screen" width="250" />
 &nbsp;&nbsp;
